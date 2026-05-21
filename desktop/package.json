@@ -45,7 +45,7 @@
         "@types/eslint__js": "^8.42.3",
         "@types/ffmpeg-static": "^3.0",
         "concurrently": "^8",
-        "electron": "^30",
+        "electron": "^39",
         "electron-builder": "25.0.0-alpha.8",
         "eslint": "^9.4.0",
         "prettier": "^3",
